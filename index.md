@@ -7,7 +7,7 @@ title: PlebMachine Core
 # Commonly Known as _**Juelz**_
 -----
 
-# 🎧 Julian Boyd De Villiers
+# 🎧 Jullian Boyd De Villiers
 
 ## AKA: Juelz • DJ Boy Mist
 ---
@@ -17,9 +17,9 @@ title: PlebMachine Core
 
 Musician • Audio Producer • FL Studio Enthusiast • Creative Collaborator
 
-Welcome to the official archive and creative node of Julian Boyd De Villiers, also known as **Juelz** and **DJ Boy Mist**.
+Welcome to the official archive and creative node of Jullian Boyd De Villiers, also known as **Juelz** and **DJ Boy Mist**.
 
-A long-time collaborator within the Plebware and PlebMachine ecosystem, Julian represents the audio and creative production side of the project.
+A long-time collaborator within the Plebware and PlebMachine ecosystem, Jullian represents the audio and creative production side of the project.
 
 Known as:
 > “The other half of Scribble and Scratch.”
@@ -28,7 +28,7 @@ Known as:
 
 ## 🎼 Audio & Creative Background
 
-Julian has been involved in music production, experimental audio work, remixing, and digital sound engineering for many years.
+Jullian has been involved in music production, experimental audio work, remixing, and digital sound engineering for many years.
 
 His creative interests include:
 
@@ -44,7 +44,7 @@ His creative interests include:
 
 ## 🎹 FL Studio Since 2010
 
-An active **FL Studio user and aficionado since 2010**, Julian has spent years refining his approach to music creation and digital production workflows.
+An active **FL Studio user and aficionado since 2010**, Jullian has spent years refining his approach to music creation and digital production workflows.
 
 FL Studio became both:
 - a creative instrument
@@ -56,7 +56,7 @@ allowing experimentation across multiple styles and soundscapes.
 
 ## 🎧 Scribble and Scratch
 
-As one half of **Scribble and Scratch**, Julian contributed to collaborative creative concepts involving:
+As one half of **Scribble and Scratch**, Jullian contributed to collaborative creative concepts involving:
 
 - music
 - audio experimentation
@@ -70,7 +70,7 @@ The project evolved organically through experimentation, collaboration, and crea
 
 ## ⚙️ Connection to PlebMachine
 
-Within the broader PlebMachine ecosystem, Julian contributes to:
+Within the broader PlebMachine ecosystem, Jullian contributes to:
 
 - system audio concepts
 - startup sound experimentation
