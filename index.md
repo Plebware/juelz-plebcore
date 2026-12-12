@@ -18,6 +18,16 @@ description: "The creative archive of Jullian Boyd De Villiers, known as Juelz a
   </div>
 </section>
 
+<div class="pw-home">
+<section class="pw-section" aria-labelledby="juelz-categories">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Explore the creative archive.</p><h2 id="juelz-categories">Browse Juelz PlebCore by subject.</h2></div></div>
+  <p class="pw-section-intro">Explore the seven creative areas that organise original music, DJ Boy Mist, Scribble & Scratch, audio production, music software, collaborations and media.</p>
+  {% include project-category-index.html section_slug="creative" %}
+</section>
+</div>
+
+
+
 <section class="pw-section" aria-labelledby="juelz-purpose">
   <div class="pw-section-head"><div><p class="pw-eyebrow">The person behind the sound.</p><h2 id="juelz-purpose">A creative home for Juelz.</h2></div></div>
   <p class="pw-section-intro">Juelz PlebCore is Jullian's own archive. It preserves his identity and creative interests rather than treating him as an extension of another project. Music, audio production, experimentation and collaboration are the centre of this space.</p>
