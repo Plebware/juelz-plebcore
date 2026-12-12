@@ -79,3 +79,5 @@ description: "The creative archive of Jullian Boyd De Villiers, known as Juelz a
 </section>
 
 </div>
+
+<!-- Refresh archive cards after shared heading-wrap and grid update. -->
