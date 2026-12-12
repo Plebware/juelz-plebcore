@@ -9,3 +9,6 @@ plugins:
   - jekyll-sitemap
 
 remote_theme: Plebware/pleb-theme
+project_section_slug: "creative"
+project_section_name: "Juelz PlebCore"
+project_theme: "juelz"
